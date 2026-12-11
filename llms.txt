@@ -1,0 +1,11 @@
+# ProdejSnadno
+
+> Prodej bytů, domů a pozemků v Praze a Středočeském kraji. Bezplatný odhad ceny nemovitosti, profesionální makléři a kompletní právní servis.
+
+ProdejSnadno pomáhá majitelům prodat byt nebo dům rychle a za nejlepší tržní cenu. Nabízíme nezávazný odhad ceny do 24 hodin, profesionální fotografie, marketing a kompletní právní servis až po předání klíčů.
+
+## Pages
+
+- [Domů](/): Hlavní stránka – odhad ceny zdarma, služby a kontakt.
+- [Nemovitosti](/nemovitosti): Aktuální nabídka bytů, domů a pozemků na prodej.
+- [Blog](/blog): Články a rady o prodeji nemovitostí, tržních cenách a právní problematice.
